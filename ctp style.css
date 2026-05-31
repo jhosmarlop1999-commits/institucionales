@@ -1,0 +1,155 @@
+/* Estilos generales */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Encabezado */
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+    background: white;
+    border-bottom: 3px solid #0a8f2a;
+}
+
+/* LOGO */
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img{
+    width: 60px;
+}
+
+.texto-logo span{
+    font-weight: bold;
+    display: block;
+}
+
+.texto-logo small{
+    color: gray;
+}
+
+/* MENU */
+.menu ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.menu ul li a{
+    text-decoration: none;
+    color: green;
+    font-weight: bold;
+}
+
+.menu ul li a:hover{
+    color: darkgreen;
+}
+
+/* BOTÓN */
+.boton a{
+    background: green;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.boton a:hover{
+    background: darkgreen;
+}
+/* Contenido */
+main{
+    padding: 20px;
+}
+
+.bienvenida{
+    text-align: center;
+}
+
+.bienvenida img{
+    width: 50%;
+    max-width: 8
+    900px;
+    border-radius: 5px;
+}
+
+.bienvenida h2{
+    margin: 15px 0;
+}
+
+.bienvenida p{
+    max-width: 800px;
+    margin: auto;
+}
+
+/* Carreras */
+.carreras{
+    margin-top: 40px;
+}
+
+.carreras h2{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.contenedor-carreras{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.tarjeta{
+    background-color: white;
+    width: 300px;
+    padding: 20px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+}
+
+.tarjeta h3{
+    color: #003366;
+    margin-bottom: 10px;
+}
+
+/* Pie de página */
+footer{
+    background-color: #1f1f1f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px){
+
+    nav ul{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contenedor-carreras{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .tarjeta{
+        width: 90%;
+    }
+}
